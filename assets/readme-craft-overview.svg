@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
   <title id="title">readme-craft — 面向用户的 README 写作 skill</title>
-  <desc id="desc">readme-craft 使用六步用户决策框架，帮助写作、审阅和优化项目 README。图中展示真实 dsh-trafficlight 项目截图。</desc>
+  <desc id="desc">readme-craft 使用六步用户决策框架，帮助写作、审阅和优化项目 README。图中展示通用的 README 页面结构示意。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#080d17"/></linearGradient>
     <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#54d6c8"/><stop offset="1" stop-color="#75a7ff"/></linearGradient>
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000814" flood-opacity=".4"/></filter>
-    <clipPath id="panelClip"><rect x="690" y="178" width="445" height="310" rx="20"/></clipPath>
   </defs>
   <rect width="1200" height="630" rx="26" fill="url(#bg)"/>
   <circle cx="1080" cy="30" r="230" fill="#1e3557" opacity=".16"/>
@@ -47,10 +46,37 @@
 
     <g filter="url(#shadow)">
       <rect x="690" y="178" width="445" height="310" rx="20" fill="#171c24" stroke="#344154"/>
-      <image href="dsh-trafficlight-overview.png" x="690" y="178" width="445" height="310" preserveAspectRatio="xMidYMid meet" clip-path="url(#panelClip)"/>
-      <rect x="690" y="178" width="445" height="310" rx="20" fill="none" stroke="#637080" stroke-opacity=".65"/>
+      <rect x="709" y="197" width="407" height="272" rx="13" fill="#0d1219" stroke="#273241"/>
+      <rect x="709" y="197" width="407" height="40" rx="13" fill="#202936"/>
+      <circle cx="729" cy="217" r="5" fill="#54d6c8"/>
+      <circle cx="747" cy="217" r="5" fill="#75a7ff"/>
+      <circle cx="765" cy="217" r="5" fill="#6b7788"/>
+      <text x="790" y="222" fill="#c7d1dd" font-size="14" font-weight="650">README.md</text>
+
+      <text x="733" y="270" fill="#f4f7fb" font-size="24" font-weight="750">project-name</text>
+      <text x="733" y="294" fill="#b9c5d3" font-size="14">一句话价值主张：为谁解决什么问题</text>
+      <rect x="733" y="308" width="62" height="20" rx="6" fill="#18343a" stroke="#2c5b5e"/>
+      <text x="744" y="322" fill="#91e2d8" font-size="10" font-weight="700">AGENT</text>
+      <rect x="803" y="308" width="69" height="20" rx="6" fill="#1c2b41" stroke="#344c72"/>
+      <text x="814" y="322" fill="#bdd2f7" font-size="10" font-weight="700">OPEN SOURCE</text>
+      <rect x="880" y="308" width="48" height="20" rx="6" fill="#26303d" stroke="#3d4a5a"/>
+      <text x="890" y="322" fill="#b9c5d3" font-size="10" font-weight="700">MIT</text>
+
+      <rect x="733" y="342" width="359" height="56" rx="10" fill="#132532" stroke="#2d4e5c"/>
+      <rect x="748" y="356" width="40" height="28" rx="7" fill="#1d4a4f"/>
+      <path d="M758 377l8-10 7 7 9-13" fill="none" stroke="#8ce3d7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="803" y="368" fill="#dce9f3" font-size="13" font-weight="650">真实视觉证据</text>
+      <text x="803" y="386" fill="#8ea2b5" font-size="11">截图 / GIF / Demo / 可编辑 SVG</text>
+
+      <g fill="#9fb0c2" font-size="12">
+        <text x="733" y="421">01  这是什么</text>
+        <text x="893" y="421">02  有何价值</text>
+        <text x="733" y="445">03  值得信任</text>
+        <text x="893" y="445">04  怎么安装</text>
+      </g>
+      <rect x="733" y="425" width="138" height="6" rx="3" fill="#54d6c8" opacity=".6"/>
     </g>
-    <text x="690" y="519" fill="#8493a7" font-size="14">真实案例：dsh-trafficlight 状态悬浮窗</text>
+    <text x="690" y="519" fill="#8493a7" font-size="14">通用 README 结构示意：标题 · 证据 · 安装 · 使用 · 反馈</text>
     <text x="70" y="590" fill="#76869a" font-size="14">README 不是作者的自述，而是用户决策的路线图。</text>
     <text x="1135" y="590" text-anchor="end" fill="#607186" font-size="13">erinwangstudio-art / readme-craft</text>
   </g>
