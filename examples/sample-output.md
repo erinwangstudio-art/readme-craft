@@ -1,70 +1,32 @@
-# Sample output: a README generated with `readme-craft`
+# README 示例：dsh-trafficlight
 
-This file shows the kind of structure `readme-craft` produces. It is a worked example, not instructions — everything below is a simulated result for a fictional project called `focus-timer`.
+以下片段展示 `readme-craft` 用户优先的 README 结构。示例基于 [dsh-trafficlight](https://github.com/erinwangstudio-art/dsh-trafficlight) 的真实功能和真实截图，图片文件位于同目录的 `../assets/dsh-trafficlight-overview.png`。
 
----
+````markdown
+# dsh-trafficlight
 
-```markdown
-# focus-timer
-A terminal Pomodoro timer for developers who want deep work without leaving the keyboard.
+**任务状态灯（dsh-trafficlight）**是 DeepSeek Harness 的会话状态监控插件。订阅会话后，可在 macOS 全局悬浮窗或 DSH 侧栏里查看进度：红灯表示等待你批准或回答，黄灯表示正在执行，绿灯表示已完成。
 
-![focus-timer running in a terminal](./docs/focus-timer-demo.gif)
+![dsh-trafficlight 悬浮窗中的红灯阻塞、黄灯执行中和绿灯完成状态](../assets/dsh-trafficlight-overview.png)
 
-[Try the interactive demo](https://example.com/focus-timer-demo)
+## 快速开始
 
-## Why this exists
-You lose focus switching to a web timer. The tools that stay in your terminal
-are either too bare (no session history) or too heavy (daemon + config files).
-`focus-timer` gives you a 25/5 cycle you can start with one command, keeps a
-local log of your sessions, and never opens a browser.
+在 DSH Desktop 中安装：
 
-## Features
-- One command to start, pause, and skip: `ft start`, `ft pause`, `ft skip`
-- Session history stored locally in `~/.focus-timer`
-- Sound and desktop-notification alerts, both optional
-- Themes that work in any terminal
-
-## Installation
-brew install focus-timer
-
-Requirements:
-- macOS or Linux
-- Node.js >= 18
-
-## Quick start
-ft start          # begins a 25-minute focus block
-ft status         # shows remaining time
-ft log --week     # shows this week's sessions
-
-## Configuration / usage
-Run `ft config` to open the interactive config menu.
-
-| Option | Default | What it does |
-|---|---|---|
-| focus_minutes | 25 | Length of a focus block |
-| break_minutes | 5 | Length of a break |
-| notify | true | Send a desktop notification on completion |
-
-## Privacy & compatibility
-- All session data stays in `~/.focus-timer`; nothing is uploaded.
-- Requires terminal ANSI color support for theming; plain mode works without it.
-- On macOS, notifications need Terminal notification permission on first run.
-
-## Feedback & contributing
-Found a bug or have a suggestion? Open an issue:
-`https://github.com/example/focus-timer/issues`
-
-Pull requests are welcome. For bug reports, please include:
-- `focus-timer --version` output
-- OS and terminal
-- Steps to reproduce
-
-## License
-[MIT](LICENSE)
+```bash
+dsh plugin --profile desktop add https://github.com/erinwangstudio-art/dsh-trafficlight.git
 ```
 
----
+安装后重启 DSH，打开一个会话并点击顶部的「🚦订阅」。
 
-Notice how each section answers the reader's next question in order:
-what it is → see it → why it exists → can I install → how do I use → what if it breaks.
-That ordering is the whole method.
+## 状态含义
+
+| 灯 | 含义 |
+|---|---|
+| 🔴 红 | 等待批准，或需要你回答问题 |
+| 🟡 黄 | 当前回合正在执行 |
+| 🟢 绿 | 当前回合已完成 |
+| ⚪ 灰 | 空闲或离线 |
+````
+
+实际项目 README 还可以继续补充配置、兼容性、隐私和问题反馈。示例图片是产品截图，不是 AI 生成的仿制界面。
