@@ -17,7 +17,7 @@
 
 本项目的README就是使用这个skill生成。
 
-其他真实项目实际项目效果：** [dsh-trafficlight](https://github.com/erinwangstudio-art/dsh-trafficlight)。
+其他真实项目实际项目效果：[dsh-trafficlight](https://github.com/erinwangstudio-art/dsh-trafficlight)。
 
 ## 为什么需要它
 
@@ -32,7 +32,7 @@
 | 🧭 用户决策顺序 | 从项目定位、价值与视觉证据，到信任、安装、使用和反馈 |
 | 🔎 搜索友好 | 组织标题、简介、关键词、Topics 和图片替代文本，让项目更容易被相关搜索发现 |
 | 🖼️ 真实视觉证据 | 优先使用项目真实截图、GIF 或 Demo；不把概念图冒充产品截图 |
-| ✏️ 模型无关的 SVG 介绍图 | 用原生 SVG 绘制简洁、可编辑、文字准确的项目介绍图，并检查尺寸、留白、标签与 GitHub 渲染效果 |
+| ✏️ SVG介绍图 | 不依赖生图模型，用原生 SVG 绘制简洁、可编辑、文字准确的项目介绍图，并检查尺寸、留白、标签与 GitHub 渲染效果 |
 | 🛡️ 信任前置 | 说明兼容性、权限、数据处理方式和已知限制 |
 | 🧩 DSH 插件支持 | 补充 Discover 描述、locale meta、安装方式与构建脚本授权等注意点 |
 | 📝 README 审阅 | 指出具体问题，按优先级给出修改建议，也可直接重写选定章节 |
