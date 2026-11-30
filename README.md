@@ -11,7 +11,7 @@
 
 **一个面向 AI Agent 的 README 写作 skill：按用户决策顺序写、审、优化项目 README，让项目更容易被找到、理解和使用。**
 
-![readme-craft 用户优先 README 方法概览](./assets/readme-craft-overview.svg)
+![readme-craft 用户优先 README 方法概览](./assets/readme-craft-overview-v2.svg)
 
 ## 它能写出什么样的 README
 
