@@ -47,11 +47,17 @@ A reader moves through the README in this order. Write sections in this order.
    - Use real output, not idealized mock-ups.
    - One strong visual beats three paragraphs.
 
-3. **Self-contained**
+3. **Use emoji as restrained visual anchors**
+   - In a core-features list, a small, consistent set of relevant emoji can make benefits easier to scan.
+   - Put one emoji at the start of each feature bullet, and make it reinforce the benefit (for example, 🔎 search, 🛡️ privacy, ⚡ speed).
+   - Keep the list readable without emoji; don't use emoji in every heading, sentence, or badge, and avoid decorative or mismatched symbols.
+   - Follow the project's existing tone and audience. Omit emoji when they would feel unprofessional, inaccessible, or visually noisy.
+
+4. **Self-contained**
    - Treat the README as the whole docs page unless a separate docs site is maintained.
    - Avoid "see docs for details" without summarizing the key facts in the README.
 
-4. **Trust-first**
+5. **Trust-first**
    - Put privacy, permissions, compatibility risks, and limitations early.
    - Stating risks clearly increases trust; hiding them destroys it.
 
@@ -93,9 +99,9 @@ Use this template as a starting point. Drop sections that don't fit; never skip 
 <the pain point> → <existing solutions and why they fall short> → <how this solves it>
 
 ## Features
-- <user-visible benefit 1>
-- <user-visible benefit 2>
-- <user-visible benefit 3>
+- ⚡ <user-visible benefit 1>
+- 🧭 <user-visible benefit 2>
+- 🔒 <user-visible benefit 3>
 
 ## Installation
 <copy-paste command for the easiest method>
@@ -150,7 +156,45 @@ Common failure patterns to flag:
 
 ---
 
-## 6. DSH plugin specifics
+## 6. Create a README introduction graphic with SVG
+
+When the user asks for an illustration, hero image, or visual introduction for a README, prefer a hand-authored, self-contained SVG over image generation. This keeps labels accurate, makes the source editable, avoids image-model dependence, and requires no runtime dependencies.
+
+### Before drawing
+
+- Use the user's confirmed subject, audience, and key message. If the target or intended use is unclear, ask one concise question; don't invent product capabilities.
+- For a GitHub README hero graphic, use **1200×630** as the default landscape canvas unless the user requests another aspect ratio or the source README has a clear existing image convention.
+- Inspect the project's existing README and real screenshots/assets when available. Use them as evidence; don't claim a mockup is a real screenshot.
+- If asked to create an introduction graphic for an existing project, preserve the exact feature semantics and labels found in its README. Simplify the picture, not the facts.
+
+### Visual composition
+
+- Put the product/project name and concise value proposition first.
+- Show one central visual idea, product shape, or illustrative UI; add only the supporting details needed to understand it.
+- For stateful products, show states with both color and text/shape labels. Never rely on color alone. Keep colors consistent with the product's real semantics.
+- Use short, readable labels. Avoid tiny captions, dense feature grids, decorative pseudo-UI, and text that merely repeats nearby README copy.
+- Use a clear hierarchy, generous whitespace, high contrast, restrained palette, and consistent spacing/radii.
+- At the bottom or in a quiet corner, optional project/repository attribution is fine; don't let it compete with the title or value proposition.
+
+### SVG implementation
+
+- Write a standalone SVG with explicit `width`, `height`, and `viewBox`; use semantic `<title>` and `<desc>` for accessibility.
+- Use native vector shapes, gradients, and filters sparingly. Keep text as selectable SVG text, not paths, so it remains searchable and editable.
+- Use a robust system-font stack including the appropriate CJK fallbacks for Chinese copy, e.g. `-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif`.
+- Keep the SVG self-contained: no external images, font downloads, CSS files, scripts, event handlers, or network references.
+- Use meaningful, keyword-aware file names such as `assets/readme-hero.svg`; write concise, descriptive alt text when embedding it in README.
+- Never change a repository's README or push the asset unless the user explicitly asks for those actions.
+
+### Preview and delivery
+
+- Render the SVG in a browser or available SVG renderer at its intended aspect ratio; inspect the rendered result, not only the source.
+- Check that all text fits, CJK glyphs render, no labels overlap, contrast remains adequate, and it still reads when scaled to a typical GitHub content width.
+- A temporary PNG/JPEG preview is for visual QA. Keep it out of the project unless the user asks for a raster export; the editable SVG is the deliverable.
+- If the SVG is schematic or illustrative, label it as an illustration where needed; don't present it as a captured real product screenshot.
+
+---
+
+## 7. DSH plugin specifics
 
 When the README is for a DSH plugin, apply everything above, plus these points.
 
