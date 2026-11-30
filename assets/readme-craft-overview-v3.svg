@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">readme-craft — 面向用户的 README 写作 skill</title>
+  <desc id="desc">左侧介绍 readme-craft，右侧以单张通用 README 页面示意项目定位、标签、真实效果和快速开始。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#080d17"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#54d6c8"/><stop offset="1" stop-color="#75a7ff"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-18%" width="130%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000814" flood-opacity=".38"/></filter>
+  </defs>
+  <rect width="1200" height="540" rx="26" fill="url(#bg)"/>
+  <circle cx="1125" cy="35" r="220" fill="#1e3557" opacity=".14"/>
+  <circle cx="15" cy="530" r="165" fill="#164744" opacity=".11"/>
+  <path d="M56 42h1088" stroke="#273449"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <!-- Left: identity and concise positioning -->
+    <text x="72" y="104" fill="#78e0d3" font-size="15" font-weight="700" letter-spacing="2.5">AI AGENT SKILL</text>
+    <text x="1128" y="104" text-anchor="end" fill="#7d8a9b" font-size="13" font-family="SFMono-Regular,Consolas,monospace">github.com/erinwangstudio-art/readme-craft</text>
+    <text x="72" y="174" fill="#f4f7fb" font-size="47" font-weight="750">readme-craft</text>
+    <path d="M74 198h74" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <text x="72" y="250" fill="#d0d9e5" font-size="24" font-weight="600">让项目 README</text>
+    <text x="72" y="285" fill="#d0d9e5" font-size="24" font-weight="600">更容易被找到、理解和使用</text>
+    <text x="72" y="337" fill="#8d9bae" font-size="16">写作 · 审阅 · 搜索优化</text>
+    <text x="72" y="366" fill="#8d9bae" font-size="16">适用于 DSH 与其他 AI Agent</text>
+    <rect x="72" y="411" width="430" height="1" fill="#283444"/>
+    <text x="72" y="451" fill="#aab6c5" font-size="16">以用户的问题为线索，</text>
+    <text x="72" y="478" fill="#aab6c5" font-size="16">把项目信息组织成清晰的阅读路径。</text>
+
+    <!-- Right: single generic README mockup -->
+    <g filter="url(#shadow)">
+      <rect x="548" y="112" width="594" height="410" rx="22" fill="#171c24" stroke="#344154" stroke-width="1.5"/>
+      <rect x="567" y="131" width="556" height="372" rx="14" fill="#0d1219" stroke="#273241"/>
+      <path d="M581 131h528a14 14 0 0 1 14 14v30H567v-30a14 14 0 0 1 14-14Z" fill="#202936"/>
+      <circle cx="592" cy="153" r="5" fill="#54d6c8"/>
+      <circle cx="610" cy="153" r="5" fill="#75a7ff"/>
+      <circle cx="628" cy="153" r="5" fill="#6b7788"/>
+      <text x="658" y="158" fill="#c7d1dd" font-size="14" font-weight="650">README.md</text>
+
+      <text x="606" y="218" fill="#f4f7fb" font-size="30" font-weight="750">project-name</text>
+      <text x="608" y="247" fill="#b9c5d3" font-size="16">一句话说明：为谁解决什么问题</text>
+      <rect x="608" y="264" width="80" height="24" rx="7" fill="#18343a" stroke="#2c5b5e"/>
+      <text x="648" y="280" text-anchor="middle" fill="#91e2d8" font-size="11" font-weight="700">TOPIC</text>
+      <rect x="696" y="264" width="100" height="24" rx="7" fill="#1c2b41" stroke="#344c72"/>
+      <text x="746" y="280" text-anchor="middle" fill="#bdd2f7" font-size="11" font-weight="700">PLATFORM</text>
+      <rect x="804" y="264" width="78" height="24" rx="7" fill="#26303d" stroke="#3d4a5a"/>
+      <text x="843" y="280" text-anchor="middle" fill="#b9c5d3" font-size="11" font-weight="700">LICENSE</text>
+
+      <rect x="608" y="303" width="474" height="78" rx="11" fill="#132532" stroke="#2d4e5c"/>
+      <rect x="626" y="324" width="44" height="32" rx="8" fill="#1d4a4f"/>
+      <path d="M636 347l9-11 8 7 9-13" fill="none" stroke="#8ce3d7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="688" y="332" fill="#dce9f3" font-size="15" font-weight="650">真实效果图 / Demo</text>
+      <text x="688" y="354" fill="#8ea2b5" font-size="12">用可验证的产物呈现项目效果</text>
+
+      <rect x="608" y="396" width="474" height="1" fill="#29384c"/>
+      <text x="608" y="423" fill="#aebdcd" font-size="13" font-weight="650">快速开始</text>
+      <rect x="698" y="406" width="270" height="30" rx="7" fill="#111922" stroke="#2b394b"/>
+      <text x="712" y="426" fill="#8ce3d7" font-size="12" font-family="SFMono-Regular,Consolas,monospace">install · run · see the result</text>
+      <text x="608" y="460" fill="#8292a5" font-size="12">兼容性 · 隐私 · 反馈入口</text>
+    </g>
+  </g>
+</svg>
