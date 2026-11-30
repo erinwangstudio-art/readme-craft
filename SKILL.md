@@ -173,8 +173,12 @@ When the user asks for an illustration, hero image, or visual introduction for a
 - Show one central visual idea, product shape, or illustrative UI; add only the supporting details needed to understand it.
 - For stateful products, show states with both color and text/shape labels. Never rely on color alone. Keep colors consistent with the product's real semantics.
 - Use short, readable labels. Avoid tiny captions, dense feature grids, decorative pseudo-UI, and text that merely repeats nearby README copy.
+- Give every text block a distinct role. Do not repeat the same claim in the headline, feature card, footer, and labels; remove copy that merely describes what the visual already makes obvious.
 - Use a clear hierarchy, generous whitespace, high contrast, restrained palette, and consistent spacing/radii.
-- At the bottom or in a quiet corner, optional project/repository attribution is fine; don't let it compete with the title or value proposition.
+- Keep labels fully legible: size pills and cards to their text, center label text deliberately, and leave visible horizontal padding on both sides. Do not squeeze longer labels into narrow fixed-width boxes.
+- Keep all essential text and shapes inside a safe margin from the SVG viewBox edges. Allow extra space for shadows and filters so they are not clipped.
+- Place a repository URL only once, in a quiet but visible location (for example the top-right corner); ensure it does not collide with the title or edge.
+- If using a two-column composition, make the columns complementary rather than duplicative—for example, concise identity/value on one side and a single illustrative README mockup on the other.
 
 ### SVG implementation
 
@@ -188,7 +192,9 @@ When the user asks for an illustration, hero image, or visual introduction for a
 ### Preview and delivery
 
 - Render the SVG in a browser or available SVG renderer at its intended aspect ratio; inspect the rendered result, not only the source.
-- Check that all text fits, CJK glyphs render, no labels overlap, contrast remains adequate, and it still reads when scaled to a typical GitHub content width.
+- Check at the **actual expected display width** (especially GitHub README width), not only a large desktop preview. Verify SVG images and text aren't clipped by the viewBox, GitHub's scaling, filters, clip paths, or outer corner radius; if practical, also test a rasterized copy as a compatibility check.
+- Check that all text fits, CJK glyphs render, no labels overlap, pill/card text is centered and has breathing room, contrast remains adequate, and it still reads when scaled to a typical GitHub content width.
+- Inspect every edge and corner for clipping, including shadows and strokes; keep important content within a safe inset.
 - A temporary PNG/JPEG preview is for visual QA. Keep it out of the project unless the user asks for a raster export; the editable SVG is the deliverable.
 - If the SVG is schematic or illustrative, label it as an illustration where needed; don't present it as a captured real product screenshot.
 
